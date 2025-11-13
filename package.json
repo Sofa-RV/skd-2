@@ -1,0 +1,23 @@
+{
+  "name": "skd-2",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Sofa-RV/skd-2#readme",
+  "bugs": {
+    "url": "https://github.com/Sofa-RV/skd-2/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sofa-RV/skd-2.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@sofa-rv/skd": "^1.0.0"
+  }
+}
